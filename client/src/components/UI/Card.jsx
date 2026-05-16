@@ -1,0 +1,13 @@
+import './Card.css'
+
+export default function Card({ children, className = '', style, onClick }) {
+  return (
+    <div
+      className={`card ${className} ${onClick ? 'card-clickable' : ''}`}
+      style={style}
+      onClick={onClick}
+    >
+      {children}
+    </div>
+  )
+}

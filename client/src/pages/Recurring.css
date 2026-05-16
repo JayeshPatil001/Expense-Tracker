@@ -1,0 +1,212 @@
+.recurring-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.recurring-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.section-title { font-size: 18px; font-weight: 700; color: var(--text-primary); }
+.section-sub { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+
+.recurring-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.rec-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+}
+
+.rec-sum-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.expense-icon { background: rgba(239, 68, 68, 0.1) !important; }
+.income-icon { background: rgba(16, 185, 129, 0.1) !important; }
+.balance-icon { background: rgba(99, 102, 241, 0.1) !important; }
+.count-icon { background: rgba(245, 158, 11, 0.1) !important; }
+
+.rec-sum-label { font-size: 12px; color: var(--text-muted); }
+.rec-sum-value { font-size: 20px; font-weight: 700; color: var(--text-primary); margin-top: 2px; }
+.rec-sum-sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.income-value { color: var(--success) !important; }
+.expense-value { color: var(--danger) !important; }
+
+.recurring-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rec-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+.rec-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rec-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.rec-info { flex: 1; min-width: 0; }
+
+.rec-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rec-desc {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rec-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.rec-note {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-style: italic;
+}
+
+.rec-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.rec-amount {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.rec-period {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.rec-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.recurring-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  gap: 12px;
+  text-align: center;
+}
+
+.recurring-empty h3 { font-size: 18px; font-weight: 600; color: var(--text-primary); }
+.recurring-empty p { font-size: 14px; color: var(--text-muted); }
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.edit-btn { background: rgba(99, 102, 241, 0.1); color: var(--primary-light); }
+.edit-btn:hover { background: var(--primary); color: white; }
+.delete-btn { background: rgba(239, 68, 68, 0.1); color: var(--danger); }
+.delete-btn:hover { background: var(--danger); color: white; }
+
+.confirm-delete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.confirm-icon { font-size: 40px; }
+.confirm-delete p { font-size: 15px; color: var(--text-primary); }
+.confirm-actions { display: flex; gap: 12px; margin-top: 8px; }
+
+.empty-icon { font-size: 48px; }
+
+@media (max-width: 1024px) {
+  .recurring-summary { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .rec-card { flex-direction: column; align-items: flex-start; }
+  .rec-card-right { flex-direction: row; align-items: center; width: 100%; justify-content: space-between; }
+}
+
+@media (max-width: 480px) {
+  .recurring-summary { grid-template-columns: 1fr; }
+}
+
+.rec-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 16px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.rec-last {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
